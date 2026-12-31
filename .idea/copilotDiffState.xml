@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/README.md">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/README.md" />
+              <option name="originalContent" value="# Counting-Robot&#10;This is a open-source counting robot built for discord&#10;" />
+              <option name="updatedContent" value="# Counting-Robot&#10;&#10;A Discord counting bot. Type the next number in a channel; each count is saved per channel and persists when the bot restarts.&#10;&#10;- Counting starts at `1`.&#10;- The same person cannot count twice in a row.&#10;- Sending the wrong number resets the count and deletes the invalid message.&#10;- `$count` shows the current count.&#10;- `$resetcount` resets the current channel (requires Manage Server).&#10;- `$setcount &lt;number&gt;` sets the current count (requires Manage Server).&#10;&#10;Set `DISCORD_TOKEN` in a `.env` file and run `python main.py`." />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
